@@ -1,0 +1,8 @@
+OFM Porto-Novo: new "Fire by night" design
+
+1. Copy every file in this zip into your ofm-porto-novo folder, replacing the old ones.
+2. DELETE these two old files (they are no longer used):
+     src/components/ScrollReveal.tsx
+     src/components/Ring.tsx
+3. The fonts changed, so run:   npm install
+4. Then:   npm run dev   (or npm run build)
