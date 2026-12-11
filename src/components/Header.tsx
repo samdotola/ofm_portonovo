@@ -82,7 +82,7 @@ export function Header({
                 Omega Fire
               </span>
               <span className="mt-1 block whitespace-nowrap text-[0.58rem] font-bold uppercase tracking-[0.3em] text-flame min-[400px]:text-[0.62rem]">
-                Porto-Novo · Victory Arena
+                Porto-Novo
               </span>
             </span>
           </Link>
